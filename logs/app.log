@@ -1,0 +1,140 @@
+2026-01-11 14:29:46 [main] INFO  BaseClass - config.properties file loaded
+2026-01-11 14:29:49 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-01-11 14:30:00 [main] INFO  BaseClass - WebDriver initialized and browser maximized
+2026-01-11 14:30:00 [main] INFO  ActionDriver - WebDriver instance is created
+2026-01-11 14:30:00 [main] INFO  BaseClass - ActionDriver instance is created
+2026-01-11 14:30:00 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-01-11 14:30:01 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-01-11 14:30:11 [main] INFO  BaseClass - WebDriver initialized and browser maximized
+2026-01-11 14:30:11 [main] INFO  ActionDriver - WebDriver instance is created
+2026-01-11 14:30:11 [main] INFO  BaseClass - ActionDriver instance is created
+2026-01-11 14:30:12 [main] INFO  ActionDriver - Entered text: admin
+2026-01-11 14:30:12 [main] INFO  ActionDriver - Entered text: admin
+2026-01-11 14:30:12 [main] INFO  ActionDriver - clicked an element
+2026-01-11 14:30:26 [main] INFO  ActionDriver - Text are matching: Invalid credentials equals Invalid credentials
+2026-01-11 14:30:26 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-01-11 14:30:27 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-01-11 14:30:39 [main] INFO  BaseClass - WebDriver initialized and browser maximized
+2026-01-11 14:30:39 [main] INFO  ActionDriver - WebDriver instance is created
+2026-01-11 14:30:39 [main] INFO  BaseClass - ActionDriver instance is created
+2026-01-11 14:30:40 [main] INFO  ActionDriver - Entered text: Admin
+2026-01-11 14:30:40 [main] INFO  ActionDriver - Entered text: admin123
+2026-01-11 14:30:40 [main] INFO  ActionDriver - clicked an element
+2026-01-11 14:30:45 [main] INFO  ActionDriver - clicked an element
+2026-01-11 14:30:50 [main] INFO  ActionDriver - clicked an element
+2026-01-11 14:30:52 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-01-12 18:59:30 [main] INFO  BaseClass - config.properties file loaded
+2026-01-12 18:59:35 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-01-12 18:59:46 [main] INFO  BaseClass - WebDriver initialized and browser maximized
+2026-01-12 18:59:46 [main] INFO  ActionDriver - WebDriver instance is created
+2026-01-12 18:59:46 [main] INFO  BaseClass - ActionDriver instance is created
+2026-01-12 18:59:46 [main] INFO  ActionDriver - Entered text: Element with name: username Admin
+2026-01-12 18:59:46 [main] INFO  ActionDriver - Entered text: Element with name: password admin123
+2026-01-12 18:59:49 [main] INFO  ActionDriver - clicked an element--> Element with text: Login
+2026-01-12 18:59:51 [main] INFO  ActionDriver - Element is displayed Unable to describe the element
+2026-01-12 18:59:51 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-01-13 12:14:54 [main] INFO  BaseClass - config.properties file loaded
+2026-01-13 12:14:58 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-01-13 12:15:09 [main] INFO  BaseClass - WebDriver initialized and browser maximized
+2026-01-13 12:15:09 [main] INFO  ActionDriver - WebDriver instance is created
+2026-01-13 12:15:09 [main] INFO  BaseClass - ActionDriver instance is created
+2026-01-13 12:15:09 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-01-13 12:15:10 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-01-13 12:15:19 [main] INFO  BaseClass - WebDriver initialized and browser maximized
+2026-01-13 12:15:19 [main] INFO  ActionDriver - WebDriver instance is created
+2026-01-13 12:15:19 [main] INFO  BaseClass - ActionDriver instance is created
+2026-01-13 12:15:19 [main] INFO  ActionDriver - Entered text Element with name: username --> admin
+2026-01-13 12:15:19 [main] INFO  ActionDriver - Entered text Element with name: password --> admin
+2026-01-13 12:15:19 [main] INFO  ActionDriver - clicked an element--> Element with text: Login
+2026-01-13 12:15:23 [main] INFO  ActionDriver - Text are matching: Invalid credentials equals Invalid credentials
+2026-01-13 12:15:24 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-01-13 12:15:24 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-01-13 12:15:34 [main] INFO  BaseClass - WebDriver initialized and browser maximized
+2026-01-13 12:15:34 [main] INFO  ActionDriver - WebDriver instance is created
+2026-01-13 12:15:34 [main] INFO  BaseClass - ActionDriver instance is created
+2026-01-13 12:15:34 [main] INFO  ActionDriver - Entered text Element with name: username --> Admin
+2026-01-13 12:15:34 [main] INFO  ActionDriver - Entered text Element with name: password --> admin123
+2026-01-13 12:15:34 [main] INFO  ActionDriver - clicked an element--> Element with text: Login
+2026-01-13 12:15:42 [main] INFO  ActionDriver - Element is displayed Element with text: Admin
+2026-01-13 12:15:43 [main] INFO  ActionDriver - clicked an element--> Element with text: Ravi Raushan
+2026-01-13 12:15:51 [main] INFO  ActionDriver - clicked an element--> Element with text: Logout
+2026-01-13 12:15:54 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-01-13 12:15:55 [main] INFO  BaseClass - ChromeDriver instance is created
+2026-01-13 12:16:08 [main] INFO  BaseClass - WebDriver initialized and browser maximized
+2026-01-13 12:16:08 [main] INFO  ActionDriver - WebDriver instance is created
+2026-01-13 12:16:08 [main] INFO  BaseClass - ActionDriver instance is created
+2026-01-13 12:16:08 [main] INFO  ActionDriver - Entered text Element with name: username --> Admin
+2026-01-13 12:16:08 [main] INFO  ActionDriver - Entered text Element with name: password --> admin123
+2026-01-13 12:16:08 [main] INFO  ActionDriver - clicked an element--> Element with text: Login
+2026-01-13 12:16:18 [main] INFO  ActionDriver - Element is displayed Unable to describe the element
+2026-01-13 12:16:18 [main] INFO  BaseClass - WebDriver instance is closed.
+2026-01-13 12:38:17 [main] INFO  BaseClass - config.properties file loaded
+2026-01-13 12:38:20 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-01-13 12:38:20 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-01-13 12:38:20 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-01-13 12:38:31 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - WebDriver initialized and browser maximized
+2026-01-13 12:38:31 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver instance is created
+2026-01-13 12:38:31 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ActionDriver initialized for thread: 20
+2026-01-13 12:38:31 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - WebDriver initialized and browser maximized
+2026-01-13 12:38:31 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - WebDriver instance is created
+2026-01-13 12:38:31 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ActionDriver initialized for thread: 22
+2026-01-13 12:38:31 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed.
+2026-01-13 12:38:31 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered text Element with name: username --> Admin
+2026-01-13 12:38:32 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered text Element with name: password --> admin123
+2026-01-13 12:38:32 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - WebDriver initialized and browser maximized
+2026-01-13 12:38:32 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - WebDriver instance is created
+2026-01-13 12:38:32 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ActionDriver initialized for thread: 21
+2026-01-13 12:38:32 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Entered text Element with name: username --> admin
+2026-01-13 12:38:32 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Entered text Element with name: password --> admin
+2026-01-13 12:38:33 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - clicked an element--> Element with text: Login
+2026-01-13 12:38:34 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - clicked an element--> Element with text: Login
+2026-01-13 12:38:37 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Element is displayed Unable to describe the element
+2026-01-13 12:38:37 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - WebDriver instance is closed.
+2026-01-13 12:38:40 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Text are matching: Invalid credentials equals Invalid credentials
+2026-01-13 12:38:40 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - WebDriver instance is closed.
+2026-01-13 12:38:41 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-01-13 12:38:53 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - WebDriver initialized and browser maximized
+2026-01-13 12:38:53 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - WebDriver instance is created
+2026-01-13 12:38:53 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ActionDriver initialized for thread: 21
+2026-01-13 12:38:54 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Entered text Element with name: username --> Admin
+2026-01-13 12:38:54 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Entered text Element with name: password --> admin123
+2026-01-13 12:38:54 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - clicked an element--> Element with text: Login
+2026-01-13 12:39:02 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Element is displayed Element with text: Admin
+2026-01-13 12:39:02 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - clicked an element--> Element with text: Ravi Raushan
+2026-01-13 12:39:12 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - clicked an element--> Element with class: oxd-userdropdown-link
+2026-01-13 12:39:14 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - WebDriver instance is closed.
+2026-01-13 12:45:05 [main] INFO  BaseClass - config.properties file loaded
+2026-01-13 12:45:09 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ChromeDriver instance is created
+2026-01-13 12:45:09 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ChromeDriver instance is created
+2026-01-13 12:45:09 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ChromeDriver instance is created
+2026-01-13 12:45:09 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - ChromeDriver instance is created
+2026-01-13 12:45:18 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - WebDriver initialized and browser maximized
+2026-01-13 12:45:18 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - WebDriver instance is created
+2026-01-13 12:45:18 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - ActionDriver initialized for thread: 22
+2026-01-13 12:45:18 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Entered text Element with name: username --> admin
+2026-01-13 12:45:18 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Entered text Element with name: password --> admin
+2026-01-13 12:45:18 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - clicked an element--> Element with text: Login
+2026-01-13 12:45:20 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - WebDriver initialized and browser maximized
+2026-01-13 12:45:20 [TestNG-test-OrangeHRMTest-1] INFO  ActionDriver - WebDriver instance is created
+2026-01-13 12:45:20 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - ActionDriver initialized for thread: 21
+2026-01-13 12:45:20 [TestNG-test-OrangeHRMTest-1] INFO  BaseClass - WebDriver instance is closed.
+2026-01-13 12:45:20 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - WebDriver initialized and browser maximized
+2026-01-13 12:45:20 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - WebDriver instance is created
+2026-01-13 12:45:20 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - ActionDriver initialized for thread: 23
+2026-01-13 12:45:20 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered text Element with name: username --> Admin
+2026-01-13 12:45:20 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Entered text Element with name: password --> admin123
+2026-01-13 12:45:20 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - clicked an element--> Element with text: Login
+2026-01-13 12:45:22 [TestNG-test-OrangeHRMTest-2] INFO  ActionDriver - Text are matching: Invalid credentials equals Invalid credentials
+2026-01-13 12:45:22 [TestNG-test-OrangeHRMTest-2] INFO  BaseClass - WebDriver instance is closed.
+2026-01-13 12:45:24 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - WebDriver initialized and browser maximized
+2026-01-13 12:45:24 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - WebDriver instance is created
+2026-01-13 12:45:24 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - ActionDriver initialized for thread: 24
+2026-01-13 12:45:24 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Entered text Element with name: username --> Admin
+2026-01-13 12:45:24 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Entered text Element with name: password --> admin123
+2026-01-13 12:45:24 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - clicked an element--> Element with text: Login
+2026-01-13 12:45:26 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - Element is displayed Element with text: Admin
+2026-01-13 12:45:26 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - clicked an element--> Element with text: Ravi Raushan
+2026-01-13 12:45:28 [TestNG-test-OrangeHRMTest-4] INFO  ActionDriver - Element is displayed Unable to describe the element
+2026-01-13 12:45:29 [TestNG-test-OrangeHRMTest-4] INFO  BaseClass - WebDriver instance is closed.
+2026-01-13 12:45:36 [TestNG-test-OrangeHRMTest-3] INFO  ActionDriver - clicked an element--> Element with text: Logout
+2026-01-13 12:45:38 [TestNG-test-OrangeHRMTest-3] INFO  BaseClass - WebDriver instance is closed.
